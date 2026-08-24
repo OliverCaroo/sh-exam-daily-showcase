@@ -93,7 +93,7 @@ export default function Home() {
             <div className="proof-date">2026-08-24 · 上海</div>
             <div className="proof-metrics"><div><strong>2</strong><span>日报</span></div><div><strong>8</strong><span>有效信息</span></div><div><strong>3</strong><span>待复核</span></div></div>
             <div className="proof-log">
-              <p><span>08:00:01</span> 读取运行规则与目标日期</p><p><span>08:00:12</span> 核验核心官方来源</p><p><span>08:03:46</span> 生成中考 / 高考日报</p><p className="log-success"><span>08:04:02</span> RUN COMPLETED</p>
+              <p><span>STEP 01</span> 读取运行规则与目标日期</p><p><span>STEP 02</span> 核验核心官方来源</p><p><span>STEP 03</span> 生成中考 / 高考日报</p><p className="log-success"><span>STATUS</span> RUN COMPLETED</p>
             </div>
             <p className="proof-note">公开页仅展示脱敏运行摘要，不连接真实工作空间。</p>
           </div>
